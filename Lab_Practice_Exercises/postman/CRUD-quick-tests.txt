@@ -1,0 +1,12 @@
+POST http://localhost:8080/students
+Content-Type: application/json
+{"studentName":"Asha","department":"ECE","email":"asha.demo@example.com","marks":88}
+GET http://localhost:8080/students
+GET http://localhost:8080/students/1
+PUT http://localhost:8080/students/1
+Content-Type: application/json
+{"studentName":"Asha Updated","department":"ECE","email":"asha.demo@example.com","marks":91}
+DELETE http://localhost:8080/students/1
+GET http://localhost:8080/students/page?page=0&size=5&sortBy=studentName
+GET http://localhost:8080/students/search?name=Asha
+GET http://localhost:8080/students/marks-above?marks=80

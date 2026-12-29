@@ -1,0 +1,15 @@
+@WebMvcTest(StudentController.class)
+class StudentControllerMockMvcTest {
+ @Autowired MockMvc mvc;
+ @MockBean StudentService service;
+ @Test void listStudentsReturns200() throws Exception {
+  when(service.findAll()).thenReturn(List.of(new Student("Asha","ECE","asha@example.com",88.0)));
+  mvc.perform(get("/students").accept(MediaType.APPLICATION_JSON))
+    .andExpect(status().isOk())
+    .andExpect(jsonPath("$[0].studentName").value("Asha"));
+ }
+}
+
+Imports needed: WebMvcTest, MockBean, MockMvc, static MockMvcRequestBuilders.get,
+static MockMvcResultMatchers.*, static Mockito.when. Put this in src/test/java under
+matching package and adapt to your service/controller package.

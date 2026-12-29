@@ -1,0 +1,2 @@
+# React advanced practical examples
+The `src/advanced` folder contains a Higher Order Component (`withLogger`), Render Props (`MouseTracker`), controlled marks calculator, useEffect lifecycle demonstration and protected route example. Import these components into App.jsx and add routes/buttons to demonstrate each exercise. The protected route needs a real authentication state from Context or a login flow; the boolean prop is a teaching example, not production security.

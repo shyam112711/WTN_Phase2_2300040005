@@ -1,0 +1,12 @@
+{
+ "info":{"name":"Student Management API","schema":"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+ "item":[
+  {"name":"Get all students","request":{"method":"GET","url":"http://localhost:8080/students"}},
+  {"name":"Get student by ID","request":{"method":"GET","url":"http://localhost:8080/students/1"}},
+  {"name":"Create student","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"studentName\":\"Asha\",\"department\":\"ECE\",\"email\":\"asha@example.com\",\"marks\":88}"},"url":"http://localhost:8080/students"}},
+  {"name":"Update student","request":{"method":"PUT","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\"studentName\":\"Asha Rao\",\"department\":\"ECE\",\"email\":\"asha@example.com\",\"marks\":91}"},"url":"http://localhost:8080/students/1"}},
+  {"name":"Delete student","request":{"method":"DELETE","url":"http://localhost:8080/students/1"}},
+  {"name":"Pagination and sorting","request":{"method":"GET","url":"http://localhost:8080/students/page?page=0&size=5&sortBy=studentName"}},
+  {"name":"Search by name","request":{"method":"GET","url":"http://localhost:8080/students/search?name=ash"}}
+ ]
+}
