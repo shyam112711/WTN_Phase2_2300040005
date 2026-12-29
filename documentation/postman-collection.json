@@ -1,9 +1,0 @@
-{
-  "info": {"name":"Library Management API - Starter","schema":"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
-  "item":[
-    {"name":"Register student","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"fullName\": \"Demo Student\",\n  \"studentId\": \"STU1001\",\n  \"email\": \"student@example.com\",\n  \"phone\": \"9876543210\",\n  \"password\": \"Password123\",\n  \"role\": \"STUDENT\"\n}"},"url":"http://localhost:8081/api/auth/register"}},
-    {"name":"Login","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"email\": \"student@example.com\",\n  \"password\": \"Password123\",\n  \"role\": \"STUDENT\"\n}"},"url":"http://localhost:8081/api/auth/login"}},
-    {"name":"List books","request":{"method":"GET","url":"http://localhost:8083/api/books"}},
-    {"name":"Add book","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"title\": \"Java Programming\",\n  \"author\": \"James Gosling\",\n  \"category\": \"Programming\",\n  \"isbn\": \"9780000000001\",\n  \"totalCopies\": 5,\n  \"availableCopies\": 5\n}"},"url":"http://localhost:8083/api/books"}}
-  ]
-}
